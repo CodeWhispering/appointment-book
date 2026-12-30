@@ -2,7 +2,7 @@
 
 # Agenda de compromissos
 
-[![Testes](https://github.com/NullVulp/appointment-book/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/appointment-book/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/appointment-book/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/appointment-book/actions/workflows/testes.yml)
 
 Agenda para quem atende com hora marcada: salão, estúdio, clínica, oficina. Cada profissional tem seu **horário de trabalho**, cada serviço tem **duração** e um **intervalo depois** (limpeza, preparação). O sistema calcula os **horários livres sem sobreposição**. O cliente **agenda sozinho** numa página pública e recebe um link para **remarcar ou cancelar**. A equipe vê o **dia** em colunas por profissional, ou a **semana**.
 
