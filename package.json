@@ -1,0 +1,29 @@
+{
+  "name": "appointment-book",
+  "version": "1.0.0",
+  "description": "Agenda de compromissos: profissionais com horário de trabalho, serviços com duração e intervalo, horários livres calculados sem sobreposição, bloqueios, página pública para o cliente agendar, remarcar ou cancelar pelo link, visão de dia e semana, faltas e calendário .ics. Node.js e SQLite sem dependências de produção.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "demo": "node scripts/demo.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "author": "NullVulp",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource/dm-serif-display": "^5.3.1",
+    "@fontsource/work-sans": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.2.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
